@@ -6,6 +6,7 @@ import {
   Code2,
   ExternalLink,
   Github,
+  Linkedin,
   Mail,
   Menu,
   Moon,
@@ -213,8 +214,21 @@ function App() {
               <a className="contact-link contact-link-primary" href={`mailto:${content.identity.email}`}><Mail size={18} /><span>{content.contact.emailLabel}<small>{content.identity.email}</small></span><ArrowUpRight size={16} /></a>
               {content.socials.map((social) => (
                 <a className="contact-link" href={social.href} target="_blank" rel="noreferrer" key={social.href}>
-                  {social.icon === 'github' ? <Github size={18} /> : <span className="itch-icon">◈</span>}
-                  <span>{social.icon === 'github' ? content.contact.githubLabel : content.contact.itchLabel}<small>{social.href.replace('https://', '')}</small></span>
+                  {social.icon === 'github' ? (
+                    <Github size={18} />
+                  ) : social.icon === 'linkedin' ? (
+                    <Linkedin size={18} />
+                  ) : (
+                    <span className="itch-icon">◈</span>
+                  )}
+                  <span>
+                    {social.icon === 'github'
+                      ? content.contact.githubLabel
+                      : social.icon === 'linkedin'
+                        ? content.contact.linkedinLabel
+                        : content.contact.itchLabel}
+                    <small>{social.href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</small>
+                  </span>
                   <ArrowUpRight size={16} />
                 </a>
               ))}
