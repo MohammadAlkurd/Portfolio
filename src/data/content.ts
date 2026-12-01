@@ -1,7 +1,7 @@
 export interface SocialLink {
   label: string
   href: string
-  icon: 'github' | 'itch'
+  icon: 'github' | 'linkedin' | 'itch'
 }
 
 export interface SkillGroup {
@@ -45,7 +45,7 @@ export interface PortfolioContent {
   skills: { heading: string; intro: string; groups: SkillGroup[] }
   projects: { heading: string; intro: string; codeLabel: string; gamesLabel: string; items: Project[] }
   education: { heading: string; intro: string; entries: EducationEntry[] }
-  contact: { heading: string; body: string; emailLabel: string; githubLabel: string; itchLabel: string }
+  contact: { heading: string; body: string; emailLabel: string; githubLabel: string; linkedinLabel: string; itchLabel: string }
   socials: SocialLink[]
   footer: string
 }
@@ -197,10 +197,12 @@ export const content: PortfolioContent = {
     body: 'Open to part-time roles, internships, freelance work, and collaboration. Reach me by email or on GitHub.',
     emailLabel: 'Send an email',
     githubLabel: 'GitHub profile',
+    linkedinLabel: 'LinkedIn profile',
     itchLabel: 'itch.io profile',
   },
   socials: [
     { label: 'GitHub', href: 'https://github.com/MohammadAlkurd', icon: 'github' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mohammed-kord-7a027738a/', icon: 'linkedin' },
     { label: 'itch.io', href: 'https://mohammadalkurddev.itch.io/', icon: 'itch' },
   ],
   footer: 'Designed and built by Mohammed Kord.',
