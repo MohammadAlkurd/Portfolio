@@ -29,10 +29,16 @@ function App() {
 
     const updateActiveSection = () => {
       frameId = 0
+      const lastId = sectionIds[sectionIds.length - 1]
+      const lastSection = document.getElementById(lastId)
       const scrollBottom = window.innerHeight + window.scrollY
       const pageHeight = document.documentElement.scrollHeight
-      if (scrollBottom >= pageHeight - 2) {
-        setActiveSection(sectionIds[sectionIds.length - 1])
+      if (
+        window.scrollY > 0 &&
+        (scrollBottom >= pageHeight - 2 ||
+          (lastSection && lastSection.getBoundingClientRect().bottom <= window.innerHeight))
+      ) {
+        setActiveSection(lastId)
         return
       }
 
