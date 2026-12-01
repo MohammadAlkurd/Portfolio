@@ -25,20 +25,44 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)
-        if (visible[0]) setActiveSection(visible[0].target.id)
-      },
-      { rootMargin: '-20% 0px -65% 0px', threshold: [0.1, 0.35, 0.65] },
-    )
-    sectionIds.forEach((id) => {
-      const section = document.getElementById(id)
-      if (section) observer.observe(section)
-    })
-    return () => observer.disconnect()
+    let frameId = 0
+
+    const updateActiveSection = () => {
+      frameId = 0
+      const scrollBottom = window.innerHeight + window.scrollY
+      const pageHeight = document.documentElement.scrollHeight
+      if (window.scrollY > 0 && scrollBottom >= pageHeight - 2) {
+        setActiveSection(sectionIds[sectionIds.length - 1])
+        return
+      }
+
+      const header = document.querySelector<HTMLElement>('.site-header')
+      const offset = (header?.offsetHeight ?? 76) + 32
+      let current = sectionIds[0]
+
+      for (const id of sectionIds) {
+        const section = document.getElementById(id)
+        if (section && section.getBoundingClientRect().top <= offset) {
+          current = id
+        }
+      }
+
+      setActiveSection(current)
+    }
+
+    const onScroll = () => {
+      if (!frameId) frameId = window.requestAnimationFrame(updateActiveSection)
+    }
+
+    updateActiveSection()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll, { passive: true })
+
+    return () => {
+      if (frameId) window.cancelAnimationFrame(frameId)
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+    }
   }, [])
 
   const toggleTheme = () => {
@@ -60,16 +84,22 @@ function App() {
             <span className="brand-name">{content.identity.name}</span>
           </a>
           <nav className={`main-nav ${menuOpen ? 'is-open' : ''}`} id="main-navigation" aria-label="Main navigation">
-            {content.navigation.map((item) => (
-              <a
-                className={activeSection === item.href.slice(1) ? 'active' : ''}
-                href={item.href}
-                key={item.href}
-                onClick={closeMenu}
-              >
-                {item.label}
-              </a>
-            ))}
+            {content.navigation.map((item) => {
+              const id = item.href.slice(1)
+              return (
+                <a
+                  className={activeSection === id ? 'active' : ''}
+                  href={item.href}
+                  key={item.href}
+                  onClick={() => {
+                    setActiveSection(id)
+                    closeMenu()
+                  }}
+                >
+                  {item.label}
+                </a>
+              )
+            })}
           </nav>
           <div className="header-actions">
             <button className="icon-button" type="button" onClick={toggleTheme} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}>
