@@ -2,6 +2,10 @@
 
 Personal portfolio for Mohammed Kord, a Computer Engineering student at Palestine Polytechnic University. It is a static single-page application built with React, TypeScript, and Vite, and deployed to GitHub Pages with GitHub Actions.
 
+## Implementation note
+
+This portfolio was built primarily by AI coding tools. Mohammed provided the content, requirements, and direction, then reviewed and iterated on the generated result; he did not hand-write most of the frontend implementation.
+
 ## Local development
 
 ```bash
