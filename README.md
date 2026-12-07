@@ -4,7 +4,7 @@ Personal portfolio for Mohammed Kord, a Computer Engineering student at Palestin
 
 ## Implementation note
 
-This portfolio was built primarily by AI coding tools, starting from an online template. Mohammed provided the content, requirements, and direction, then reviewed and iterated on the generated result; he did not hand-write most of the frontend implementation.
+This portfolio was built primarily by AI coding tools. Mohammed provided the content, requirements, and direction, then reviewed and iterated on the generated result; he did not hand-write most of the frontend implementation.
 
 ## Local development
 
