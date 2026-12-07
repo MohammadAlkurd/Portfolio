@@ -1,6 +1,6 @@
 # Mohammed Kord — Portfolio
 
-Personal portfolio for Mohammed Kord, a Computer Engineering student at Palestine Polytechnic University. Built with Vite, React, TypeScript, and Tailwind CSS.
+Personal portfolio for Mohammed Kord, a Computer Engineering student at Palestine Polytechnic University. It is a static single-page application built with React, TypeScript, and Vite, and deployed to GitHub Pages with GitHub Actions.
 
 ## Local development
 
@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-The development server is available at the URL Vite prints in the terminal.
+Vite prints the local development URL in the terminal.
 
 ## Checks and production build
 
@@ -20,25 +20,52 @@ npm run build
 npm run preview
 ```
 
+- `lint` runs ESLint.
+- `typecheck` runs TypeScript without emitting files.
+- `build` typechecks the app and creates the production bundle in `dist/`.
+- `preview` serves the production build locally.
+
+## Editing portfolio content
+
+Identity details, navigation items, hero copy, skills, projects, education, contact links, and footer text all live in **`src/data/content.ts`**.
+
+Update the typed `content` object there instead of editing markup throughout the app. TypeScript validates the shape of the data, including optional project fields such as `repo`, `demo`, `featured`, and `genre`.
+
+Projects use the `kind` field to control grouping:
+
+- `kind: 'code'` appears under **Code projects**.
+- `kind: 'game'` appears under **Playable games**.
+
+The resume button points to `public/mohammed-kord-cv.pdf` through the configured GitHub Pages URL. Replacing that PDF with the same filename updates the downloadable resume without changing code.
+
+## Project structure
+
+- `index.html` — HTML shell, metadata, initial theme bootstrap, and React mount point
+- `src/main.tsx` — React root setup
+- `src/App.tsx` — page layout, navigation state, theme toggle, and rendering logic
+- `src/data/content.ts` — typed portfolio content and content interfaces
+- `src/styles.css` — theme tokens, responsive layout, accessibility styles, and visual design
+- `public/` — static assets copied into the production build
+- `.github/workflows/deploy.yml` — GitHub Pages deployment pipeline
+
+## Styling approach
+
+Tailwind CSS is installed and processed through PostCSS, but most of the design is implemented with handwritten semantic CSS classes and CSS custom properties in `src/styles.css`. The light/dark theme is controlled by the `data-theme` attribute on the root HTML element.
+
+The stylesheet includes responsive grid/flex layouts, fluid typography, keyboard focus styles, reduced-motion handling, and mobile navigation behavior.
+
 ## Deployment
 
-The repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. On every push to `main`, it builds the site and deploys the `dist` artifact to GitHub Pages. The Vite base path is configured for:
+The repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. On every push to `main`, it:
+
+1. checks out the repository;
+2. installs dependencies with `npm ci`;
+3. runs the production build;
+4. uploads `dist/` as a GitHub Pages artifact;
+5. deploys it to GitHub Pages.
+
+The Vite base path is configured in `vite.config.ts` for:
 
 `https://mohammadalkurd.github.io/Portfolio/`
 
-The workflow enables GitHub Pages automatically on its first successful run. If automatic enablement is unavailable for the repository, use **Settings → Pages → Build and deployment → GitHub Actions** as a fallback.
-
-## How to edit your content
-
-All identity, copy, social links, skills, education, and projects live in **`src/data/content.ts`**. Update the typed `content` object there to change the portfolio without editing components.
-
-- Replace `PLACEHOLDER_RESUME_URL` when a resume link is ready; the resume button is hidden until then.
-- Keep project links and descriptions in the data module so the UI remains reusable.
-- A project can use `kind: 'game'` to appear in the distinct playable games group, and `demo` for a play/live link.
-
-## Structure
-
-- `src/data/content.ts` — editable, typed portfolio content
-- `src/App.tsx` — semantic page sections and interactions
-- `src/styles.css` — responsive design tokens and styling
-- `.github/workflows/deploy.yml` — GitHub Pages deployment
+If Pages is not enabled automatically, use **Settings → Pages → Build and deployment → GitHub Actions**.
