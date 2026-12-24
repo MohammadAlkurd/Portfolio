@@ -106,6 +106,14 @@ export const content: PortfolioContent = {
         kind: 'code',
       },
       {
+        title: 'Grove',
+        description: 'A model-independent AI tutoring harness: a desktop study app built around a step-by-step agent loop where the model proposes actions (open memory notes, read textbook pages, call MCP tools) and the harness enforces permissions, limits and saving. Swappable local and cloud models, a visible and editable memory graph, course-material integration, and a test and benchmark suite for comparing model behaviour.',
+        tech: ['Python', 'Rust', 'QML', 'MCP', 'LLM agents'],
+        repo: 'https://github.com/MohammadAlkurd/grove',
+        featured: true,
+        kind: 'code',
+      },
+      {
         title: 'Hand Gestures To Action',
         description: 'A PyQt6 desktop app for KDE Linux that turns custom webcam hand gestures into real actions. Record a gesture, it extracts hand landmarks and trains a small MLP classifier, then bind the gesture to a keypress or script and the inference loop fires it live. Includes a test mode that shows predictions without triggering actions.',
         tech: ['Python', 'PyQt6', 'PyTorch', 'MediaPipe hand landmarks', 'pynput'],
