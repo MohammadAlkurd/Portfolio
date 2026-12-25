@@ -54,9 +54,9 @@ export const PLACEHOLDER_RESUME_URL = 'PLACEHOLDER_RESUME_URL'
 export const content: PortfolioContent = {
   identity: {
     name: 'Mohammed Kord',
-    title: 'Computer Engineering Student',
+    title: 'Computer Engineering Student · Aspiring ML Researcher',
     location: 'Hebron, Palestine',
-    tagline: 'Computer Engineering student at Palestine Polytechnic University, focused on artificial intelligence, competitive programming, and software engineering.',
+    tagline: 'Computer Engineering student at Palestine Polytechnic University, focused on machine learning research, retrieval systems, and AI in education.',
     email: 'alkurd.2000.md@gmail.com',
     resume: 'https://mohammadalkurd.github.io/Portfolio/mohammed-kord-cv.pdf',
   },
@@ -69,31 +69,31 @@ export const content: PortfolioContent = {
   ],
   hero: {
     eyebrow: 'Hello, I’m Mohammed',
-    intro: 'I build well-engineered software, from machine learning models to backend services and desktop applications.',
+    intro: 'I build retrieval pipelines, LLM-agent systems, and reinforcement-learning experiments to explore how machine learning systems behave in practice.',
     primaryCta: 'View projects',
     secondaryCta: 'Get in touch',
     resumeCta: 'View resume',
   },
   about: {
-    heading: 'Strong fundamentals, applied to real software.',
-    body: "I'm a Computer Engineering student at Palestine Polytechnic University with a strong interest in artificial intelligence, competitive programming, and software engineering. Competitive programming has given me a solid command of algorithms and data structures and the habit of reasoning carefully about correctness and efficiency. I apply that same discipline to building software: clean architecture, readable code, and solutions that hold up in real use, whether the problem calls for a machine learning model, a backend service, or a desktop application.",
-    addendum: "I work primarily in C# and Python, with C++ where performance matters, and I'm comfortable picking up new tools when a project calls for them. I'm currently seeking a part-time software engineering role where I can contribute to a team and keep growing as an engineer.",
+    heading: 'A strong base for research.',
+    body: "I'm a Computer Engineering student at Palestine Polytechnic University working toward a career in machine learning research. My main interests are retrieval and embedding systems, ML systems, and AI in education. Competitive programming has given me a solid command of algorithms and data structures and the habit of reasoning carefully about correctness and efficiency. I apply that same discipline to experimental software: clear assumptions, readable code, and results that can be measured and compared.",
+    addendum: "I work primarily in C# and Python, with C++ where performance matters, and I'm comfortable picking up new tools when a project calls for them. I'm currently seeking a research internship where I can help build and evaluate experimental systems while growing toward a research career.",
   },
   skills: {
-    heading: 'Tools I use to make ideas real.',
-    intro: 'A growing toolkit shaped by coursework, experiments, and projects that needed to ship.',
+    heading: 'Tools I use to explore and build.',
+    intro: 'A growing toolkit shaped by coursework, competitive programming, and research-style projects.',
     groups: [
+      { label: 'AI & ML', skills: ['PyTorch (MLP classifiers)', 'embeddings and retrieval', 'LLM agents', 'reinforcement learning', 'ONNX inference'] },
       { label: 'Languages', skills: ['C#', 'Python', 'C++', 'SQL'] },
       { label: 'Backend & Data', skills: ['ASP.NET Core Web API', 'REST API design', 'Entity Framework relationships (one-to-many, many-to-many)', 'relational schema design'] },
       { label: 'Desktop & UI', skills: ['PyQt6', 'KDE Plasma / Wayland integration', 'D-Bus', 'system tray apps'] },
-      { label: 'AI & ML', skills: ['PyTorch (MLP classifiers)', 'hand-landmark detection', 'reinforcement learning', 'ONNX inference', 'AI-assisted development and research'] },
       { label: 'Game Dev', skills: ['Godot Engine', 'Godot RL Agents', 'shaders (GDShader)'] },
       { label: 'Tools', skills: ['Git & GitHub', 'Linux', 'GitHub Actions'] },
     ],
   },
   projects: {
-    heading: 'Selected work, from systems to play.',
-    intro: 'A mix of useful desktop software, backend foundations, and small games built to learn by doing.',
+    heading: 'Selected work, from retrieval systems to learning agents.',
+    intro: 'Projects driven by questions about how systems retrieve, learn, adapt, and behave in practice.',
     codeLabel: 'Code projects',
     gamesLabel: 'Playable games',
     items: [
@@ -201,8 +201,8 @@ export const content: PortfolioContent = {
     ],
   },
   contact: {
-    heading: 'Let’s build something useful.',
-    body: 'Open to part-time roles, internships, freelance work, and collaboration. Reach me by email or on GitHub.',
+    heading: 'Let’s talk research.',
+    body: 'I’m especially interested in research internships in machine learning, retrieval systems, ML systems, and AI in education. I’m also open to software internships and collaboration.',
     emailLabel: 'Send an email',
     githubLabel: 'GitHub profile',
     linkedinLabel: 'LinkedIn profile',
