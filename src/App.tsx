@@ -136,7 +136,7 @@ function App() {
               <span className="terminal-dot" />
               <span className="terminal-dot" />
               <span className="terminal-dot" />
-              <span className="terminal-line"><b>&gt;</b> building with intent<span className="cursor" /></span>
+              <span className="terminal-line"><b>&gt;</b> researching with intent<span className="cursor" /></span>
             </div>
           </div>
         </section>
