@@ -99,7 +99,7 @@ export const content: PortfolioContent = {
     items: [
       {
         title: 'RAG Service for STEM Textbooks',
-        description: 'A self-hosted retrieval-augmented generation backend for STEM textbook PDFs: upload validation, OCR to Markdown with LaTeX formulas (MinerU), figure extraction, content-hash caching, semantic chunking, embeddings via Ollama, and vector indexing in Qdrant — all behind an ASP.NET Core API with background job queueing and live status.',
+        description: 'A self-hosted retrieval-augmented generation backend for STEM textbook PDFs: upload validation, OCR to Markdown with LaTeX formulas (MinerU), figure extraction, content-hash caching, semantic chunking, embeddings via Ollama, and vector indexing in Qdrant — all behind an ASP.NET Core API with background job queueing and live status. Evaluated on 60 Math StackExchange questions over a 789-page calculus textbook: the top five results contained a full answer for 63.3% of questions and at least a partial answer for 86.7%.',
         tech: ['C#', 'ASP.NET Core', 'Qdrant', 'Ollama', 'MinerU OCR'],
         repo: 'https://github.com/MohammadAlkurd/RAG',
         featured: true,
