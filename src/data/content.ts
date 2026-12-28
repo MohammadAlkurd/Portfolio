@@ -83,12 +83,12 @@ export const content: PortfolioContent = {
     heading: 'Tools I use to explore and build.',
     intro: 'A growing toolkit shaped by coursework, competitive programming, and research-style projects.',
     groups: [
-      { label: 'AI & ML', skills: ['PyTorch (MLP classifiers)', 'embeddings and retrieval', 'LLM agents', 'reinforcement learning', 'ONNX inference'] },
-      { label: 'Languages', skills: ['C#', 'Python', 'C++', 'SQL'] },
+      { label: 'AI & ML', skills: ['PyTorch', 'transformer fine-tuning', 'LoRA (PEFT)', 'embeddings and retrieval (Qdrant, Ollama)', 'LLM agents', 'reinforcement learning (PPO)', 'MediaPipe', 'ONNX inference'] },
+      { label: 'Languages', skills: ['Python', 'C#', 'C++', 'Kotlin', 'SQL'] },
       { label: 'Backend & Data', skills: ['ASP.NET Core Web API', 'REST API design', 'Entity Framework relationships (one-to-many, many-to-many)', 'relational schema design'] },
       { label: 'Desktop & UI', skills: ['PyQt6', 'KDE Plasma / Wayland integration', 'D-Bus', 'system tray apps'] },
       { label: 'Game Dev', skills: ['Godot Engine', 'Godot RL Agents', 'shaders (GDShader)'] },
-      { label: 'Tools', skills: ['Git & GitHub', 'Linux', 'GitHub Actions'] },
+      { label: 'Tools', skills: ['Git & GitHub', 'Linux', 'Docker', 'GitHub Actions'] },
     ],
   },
   projects: {
@@ -99,7 +99,7 @@ export const content: PortfolioContent = {
     items: [
       {
         title: 'RAG Service for STEM Textbooks',
-        description: 'A self-hosted retrieval-augmented generation backend for STEM textbook PDFs: upload validation, OCR to Markdown with LaTeX formulas (MinerU), figure extraction, content-hash caching, semantic chunking, embeddings via Ollama, and vector indexing in Qdrant — all behind an ASP.NET Core API with background job queueing and live status.',
+        description: 'A self-hosted retrieval-augmented generation backend for STEM textbook PDFs: upload validation, OCR to Markdown with LaTeX formulas (MinerU), figure extraction, content-hash caching, semantic chunking, embeddings via Ollama, and vector indexing in Qdrant — all behind an ASP.NET Core API with background job queueing and live status. Evaluated on 60 Math StackExchange questions over a 789-page calculus textbook: the top five results contained a full answer for 63.3% of questions and at least a partial answer for 86.7%.',
         tech: ['C#', 'ASP.NET Core', 'Qdrant', 'Ollama', 'MinerU OCR'],
         repo: 'https://github.com/MohammadAlkurd/RAG',
         featured: true,
@@ -126,6 +126,14 @@ export const content: PortfolioContent = {
         description: 'A reinforcement-learning experiment in the Godot engine: a ragdoll agent trained with Godot RL Agents and run back in-engine through an exported ONNX policy, with custom shaders for the scene.',
         tech: ['Godot', 'C#', 'Godot RL Agents', 'ONNX'],
         repo: 'https://github.com/MohammadAlkurd/RL_godot',
+        featured: true,
+        kind: 'code',
+      },
+      {
+        title: 'Prompt Injection Detector',
+        description: 'Fine-tuned ModernBERT-base to classify text as clean or prompt injection across six public datasets (33,536 texts after deduplication, 15,907 held out). Compared full fine-tuning, LoRA, and classifier-only training on an 8 GB GPU: full fine-tuning reached 97.96% test accuracy, while LoRA hit 97.30% training just 0.36% of parameters with 46% less training time and 38% less peak GPU memory.',
+        tech: ['Python', 'PyTorch', 'Transformers', 'PEFT', 'LoRA'],
+        repo: 'https://github.com/MohammadAlkurd/Prompt-injection-detector',
         featured: true,
         kind: 'code',
       },
@@ -196,7 +204,7 @@ export const content: PortfolioContent = {
         degree: 'B.Sc. Computer Engineering',
         location: 'Hebron, Palestine',
         period: '2025 — Present',
-        note: '11th place at PCPC (Palestinian Collegiate Programming Contest) — the national ICPC qualifier whose top teams advance to ACPC.',
+        note: 'GPA 96.1/100, ranked first in cohort. President\'s Honour List both semesters, with a full tuition scholarship for semester averages of 95/100 or higher. 11th place at PCPC (Palestinian Collegiate Programming Contest) — the national ICPC qualifier whose top teams advance to ACPC.'
       },
     ],
   },
