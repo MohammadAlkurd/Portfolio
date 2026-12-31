@@ -54,9 +54,9 @@ export const PLACEHOLDER_RESUME_URL = 'PLACEHOLDER_RESUME_URL'
 export const content: PortfolioContent = {
   identity: {
     name: 'Mohammed Kord',
-    title: 'Computer Engineering Student · Aspiring ML Researcher',
+    title: 'Computer Systems Engineering Student · Aspiring ML Researcher',
     location: 'Hebron, Palestine',
-    tagline: 'Computer Engineering student at Palestine Polytechnic University, focused on machine learning research, retrieval systems, and AI in education.',
+    tagline: 'Computer Systems Engineering student at Palestine Polytechnic University, focused on information retrieval, data systems for AI, LLM agents, and human-AI interaction in education.',
     email: 'alkurd.2000.md@gmail.com',
     resume: 'https://mohammadalkurd.github.io/Portfolio/mohammed-kord-cv.pdf',
   },
@@ -76,7 +76,7 @@ export const content: PortfolioContent = {
   },
   about: {
     heading: 'A strong base for research.',
-    body: "I'm a Computer Engineering student at Palestine Polytechnic University working toward a career in machine learning research. My main interests are retrieval and embedding systems, ML systems, and AI in education. Competitive programming has given me a solid command of algorithms and data structures and the habit of reasoning carefully about correctness and efficiency. I apply that same discipline to experimental software: clear assumptions, readable code, and results that can be measured and compared.",
+    body: "I'm a Computer Systems Engineering student at Palestine Polytechnic University working toward a career in machine learning research. My main interests are information retrieval, data systems for AI, LLM agents, and human-AI interaction in education. Competitive programming has given me a solid command of algorithms and data structures and the habit of reasoning carefully about correctness and efficiency. I apply that same discipline to experimental software: clear assumptions, readable code, and results that can be measured and compared.",
     addendum: "I work primarily in C# and Python, with C++ where performance matters, and I'm comfortable picking up new tools when a project calls for them. I'm currently seeking a research internship where I can help build and evaluate experimental systems while growing toward a research career.",
   },
   skills: {
@@ -108,7 +108,7 @@ export const content: PortfolioContent = {
       {
         title: 'Grove',
         description: 'A model-independent AI tutoring harness: a desktop study app built around a step-by-step agent loop where the model proposes actions (open memory notes, read textbook pages, call MCP tools) and the harness enforces permissions, limits and saving. Swappable local and cloud models, a visible and editable memory graph, course-material integration, and a test and benchmark suite for comparing model behaviour.',
-        tech: ['Python', 'Rust', 'QML', 'MCP', 'LLM agents'],
+        tech: ['Python', 'QML', 'MCP', 'Ollama', 'LLM agents'],
         repo: 'https://github.com/MohammadAlkurd/grove',
         featured: true,
         kind: 'code',
@@ -201,7 +201,7 @@ export const content: PortfolioContent = {
     entries: [
       {
         institution: 'Palestine Polytechnic University',
-        degree: 'B.Sc. Computer Engineering',
+        degree: 'B.Sc. Computer Systems Engineering',
         location: 'Hebron, Palestine',
         period: '2025 — Present',
         note: 'GPA 96.1/100, ranked first in cohort. President\'s Honour List both semesters, with a full tuition scholarship for semester averages of 95/100 or higher. 11th place at PCPC (Palestinian Collegiate Programming Contest) — the national ICPC qualifier whose top teams advance to ACPC.'
@@ -210,7 +210,7 @@ export const content: PortfolioContent = {
   },
   contact: {
     heading: 'Let’s talk research.',
-    body: 'I’m especially interested in research internships in machine learning, retrieval systems, ML systems, and AI in education. I’m also open to software internships and collaboration.',
+    body: 'I’m especially interested in research internships in information retrieval, data systems for AI, LLM agents, and human-AI interaction in education. I’m also open to software internships and collaboration.',
     emailLabel: 'Send an email',
     githubLabel: 'GitHub profile',
     linkedinLabel: 'LinkedIn profile',
