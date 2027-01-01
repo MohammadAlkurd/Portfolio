@@ -123,8 +123,7 @@ function App() {
 
       <div className="strip" aria-hidden="true">
         <span>
-          LLM agents ✦ machine learning ✦ alignment & AI safety ✦ human-AI learning ✦ LLM agents ✦ machine learning ✦
-          alignment & AI safety ✦ human-AI learning ✦
+          LLM agents ✦ machine learning ✦ alignment & AI safety ✦ human-AI learning ✦ LLM agents ✦ machine learning ✦ alignment & AI safety ✦ human-AI learning ✦ LLM agents ✦ machine learning ✦ alignment & AI safety ✦ human-AI learning ✦ LLM agents ✦ machine learning ✦ alignment & AI safety ✦ human-AI learning ✦ LLM agents ✦ machine learning ✦ alignment & AI safety ✦ human-AI learning ✦ LLM agents ✦ machine learning ✦ alignment & AI safety ✦ human-AI learning ✦
         </span>
       </div>
 

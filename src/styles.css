@@ -54,6 +54,7 @@ h3,
 
 @media (prefers-reduced-motion: reduce) {
   .blob,
+  .strip span,
   .sk,
   .btn,
   .proj {
@@ -191,7 +192,6 @@ h3,
   margin: 24px 0 0;
   overflow: hidden;
   white-space: nowrap;
-  text-align: center;
 }
 
 .strip span {
@@ -200,6 +200,16 @@ h3,
   font-size: 15px;
   letter-spacing: 0.06em;
   padding: 0 26px;
+  animation: slide 22s linear infinite;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 /* ---------- sections ---------- */
