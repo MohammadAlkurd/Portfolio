@@ -108,7 +108,7 @@ export const content: PortfolioContent = {
       {
         title: 'Grove',
         description: 'A model-independent AI tutoring harness: a desktop study app built around a step-by-step agent loop where the model proposes actions (open memory notes, read textbook pages, call MCP tools) and the harness enforces permissions, limits and saving. Swappable local and cloud models, a visible and editable memory graph, course-material integration, and a test and benchmark suite for comparing model behaviour.',
-        tech: ['Python', 'QML', 'MCP', 'Ollama', 'LLM agents'],
+        tech: ['Python', 'MCP', 'Ollama', 'LLM agents'],
         repo: 'https://github.com/MohammadAlkurd/grove',
         featured: true,
         kind: 'code',
