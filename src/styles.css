@@ -31,7 +31,7 @@ h3,
 }
 
 .wrap {
-  max-width: 820px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -131,7 +131,7 @@ h3,
 
 .hero p.lede {
   font-size: 19px;
-  max-width: 580px;
+  max-width: 700px;
   margin-top: 24px;
   color: #4a4062;
 }
@@ -361,6 +361,18 @@ section {
   background: var(--lilac);
 }
 
+@media (min-width: 960px) {
+  .featured {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+  }
+
+  .featured .proj:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
 /* ---------- minis ---------- */
 .minis {
   display: grid;
@@ -499,6 +511,14 @@ section {
   color: #6b5f8a;
 }
 
+@media (min-width: 960px) {
+  .skillgroups {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
 /* ---------- footer ---------- */
 footer {
   margin-top: 88px;
@@ -521,7 +541,7 @@ footer h2 em {
 
 footer p {
   color: #b9b0d4;
-  max-width: 480px;
+  max-width: 600px;
   margin-bottom: 24px;
 }
 

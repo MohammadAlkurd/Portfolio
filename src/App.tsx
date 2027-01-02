@@ -45,6 +45,12 @@ const featured = [
 
 const minis = [
   {
+    emoji: '🧪',
+    title: 'Teaching an LLM invented slang',
+    url: 'https://github.com/MohammadAlkurd/slang-acquisition-dynamics',
+    body: 'LoRA-tuned Qwen3.5-2B on 70 conversations that give three made-up words new meanings, then tracked epoch by epoch what it learned and what it cost, over 3 seeds with blind double grading.',
+  },
+  {
     emoji: '✋',
     title: 'Hand Gestures to Action',
     url: 'https://github.com/MohammadAlkurd/Hand-Gestures-To-Action',
@@ -135,23 +141,25 @@ function App() {
             <span className="line" />
           </div>
 
-          {featured.map((p) => (
-            <article className={`proj ${p.theme}`} key={p.title}>
-              <span className="tag">{p.tag}</span>
-              <h3>
-                <a href={p.url} target="_blank" rel="noreferrer">
-                  {p.title}
-                </a>
-              </h3>
-              <div className="stack">{p.stack}</div>
-              <ul>
-                {p.bullets.map((b) => (
-                  <li key={b}>{b}</li>
-                ))}
-              </ul>
-              {p.stat && <span className="stat">{p.stat}</span>}
-            </article>
-          ))}
+          <div className="featured">
+            {featured.map((p) => (
+              <article className={`proj ${p.theme}`} key={p.title}>
+                <span className="tag">{p.tag}</span>
+                <h3>
+                  <a href={p.url} target="_blank" rel="noreferrer">
+                    {p.title}
+                  </a>
+                </h3>
+                <div className="stack">{p.stack}</div>
+                <ul>
+                  {p.bullets.map((b) => (
+                    <li key={b}>{b}</li>
+                  ))}
+                </ul>
+                {p.stat && <span className="stat">{p.stat}</span>}
+              </article>
+            ))}
+          </div>
 
           <div className="minis">
             {minis.map((m) => (
@@ -196,18 +204,20 @@ function App() {
             <h2>The toolbox</h2>
             <span className="line" />
           </div>
-          {skillGroups.map((g) => (
-            <div className="skillgroup" key={g.name}>
-              <h4>{g.name}</h4>
-              <div className="skills">
-                {g.skills.map((s) => (
-                  <span className="sk" key={s}>
-                    {s}
-                  </span>
-                ))}
+          <div className="skillgroups">
+            {skillGroups.map((g) => (
+              <div className="skillgroup" key={g.name}>
+                <h4>{g.name}</h4>
+                <div className="skills">
+                  {g.skills.map((s) => (
+                    <span className="sk" key={s}>
+                      {s}
+                    </span>
+                  ))}
+                </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </section>
       </main>
 
